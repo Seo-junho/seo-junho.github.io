@@ -1,0 +1,18 @@
+Photographic environment and surface assets from Poly Haven
+License: CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+https://polyhaven.com/license
+
+Warm Restaurant
+https://polyhaven.com/a/warm_restaurant
+Photography: Greg Zaal. Processing: Jarod Guest.
+File: warm_restaurant_1k.hdr
+
+Wood Table 001
+https://polyhaven.com/a/wood_table_001
+Photography: Dimitrios Savva. Processing: Rico Cilliers.
+Files: wood_table_001_diff_1k.jpg, wood_table_001_rough_1k.jpg,
+wood_table_001_nor_gl_1k.jpg
+
+Original files downloaded on 2026-12-03. No source image modifications.
+Source URLs, file sizes and checksums are recorded in sources.json.

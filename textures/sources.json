@@ -1,0 +1,34 @@
+{
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "assets": [
+    {
+      "file": "warm_restaurant_1k.hdr",
+      "size": 1662018,
+      "md5": "0c59f97f387dbc027452bbb9330183a8",
+      "sha256": "fb0657b1145fa21107e5e925a9da6c8e84038ea6df585412e42400e8970670d1",
+      "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/warm_restaurant_1k.hdr"
+    },
+    {
+      "file": "wood_table_001_diff_1k.jpg",
+      "size": 215573,
+      "md5": "56652a7339b16a76afad20d3585f66ea",
+      "sha256": "460dd08d240f4a1f02982415048c3c5c200f385db212da18dc7e2df68bf4d0be",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_diff_1k.jpg"
+    },
+    {
+      "file": "wood_table_001_rough_1k.jpg",
+      "size": 237261,
+      "md5": "05b60bd20a1cc4355c5d73a99b245d44",
+      "sha256": "a2ca9ae89dfe7b8e2e5e92f0aa43467845417de8a50205b5852ef0d57c7624f9",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_rough_1k.jpg"
+    },
+    {
+      "file": "wood_table_001_nor_gl_1k.jpg",
+      "size": 51927,
+      "md5": "6360e09967add8baecaa5ecc55fb5e03",
+      "sha256": "9bf7ddf5721e225c20290f1772ae37f9bdfd49658f6d458259eb794e2149d3cf",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_nor_gl_1k.jpg"
+    }
+  ]
+}
