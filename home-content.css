@@ -1,0 +1,28 @@
+/* The navigation and game share the first viewport; editorial content follows. */
+html:has(body.web-home){height:auto}
+body.web-home{--home-nav-height:84px;height:auto;overflow:auto}
+.web-home #root,.web-home .game-screen{height:calc(100vh - var(--home-nav-height));height:calc(100dvh - var(--home-nav-height));min-height:400px}
+.web-home .boot{min-height:100%}
+.home-navigation,.home-content,.home-footer{font-family:"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#272b27;background:#f6f4ef;line-height:1.8;word-break:keep-all;overflow-wrap:anywhere}
+.home-navigation{min-height:var(--home-nav-height);padding:14px max(24px,calc((100% - 1080px)/2));display:flex;align-items:center;justify-content:space-between;gap:12px 32px}
+.home-navigation p{margin:0;font-weight:700;font-size:15px}
+.home-navigation p span{display:block;font-size:12px;font-weight:400;color:#565d54}
+.home-navigation nav,.home-footer nav{display:flex;flex-wrap:wrap;gap:4px 24px}
+.home-navigation a,.home-footer a{display:inline-flex;align-items:center;min-height:44px;font-size:14px}
+.home-content{padding:72px max(24px,calc((100% - 1080px)/2));outline:none}
+.home-content h2{font-size:clamp(30px,4.4vw,52px);line-height:1.25;letter-spacing:-.055em;margin:0}
+.home-content h3{font-size:22px;line-height:1.45;letter-spacing:-.035em;margin:0 0 20px}
+.home-content p{margin:0 0 16px}
+.home-content a,.home-navigation a,.home-footer a{color:#365344;text-underline-offset:5px}
+.home-content a:focus-visible,.home-navigation a:focus-visible,.home-footer a:focus-visible{outline:3px solid #365344;outline-offset:5px}
+.home-intro{display:grid;grid-template-columns:1fr 1.25fr;gap:48px;padding-bottom:56px}
+.home-content .home-play{display:inline-flex;min-height:44px;align-items:center;font-weight:700}
+.home-columns{display:grid;grid-template-columns:1fr 1fr;gap:48px;border-top:1px solid #d7d5cd;padding:44px 0}
+.home-columns ol{padding-left:22px;margin:0 0 20px}
+.home-columns li{padding-left:4px;margin-bottom:14px}
+.home-drinks{border-top:1px solid #d7d5cd;padding:44px 0}
+.home-drinks dl{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin:0}
+.home-drinks dt{font-weight:700;margin-bottom:10px}.home-drinks dd{margin:0}
+.home-footer{padding:28px max(24px,calc((100% - 1080px)/2));border-top:1px solid #d7d5cd}
+.home-footer p{margin:20px 0 0;font-size:12px;color:#565d54}
+@media(max-width:700px){body.web-home{--home-nav-height:116px}.home-navigation{align-items:flex-start;flex-direction:column;gap:0;padding:12px 20px}.home-navigation nav{gap:4px 18px}.home-content{padding:44px 24px}.home-intro,.home-columns,.home-drinks dl{grid-template-columns:1fr;gap:28px}.home-intro{padding-bottom:32px}.home-columns,.home-drinks{padding:32px 0}.home-content h3{font-size:20px}.home-footer{padding:24px}}
